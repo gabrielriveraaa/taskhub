@@ -1,0 +1,10 @@
+services:
+  api:
+    build:
+      context: ../../services/api
+      dockerfile: Dockerfile
+    environment:
+      APP_ENV: local
+      LOG_LEVEL: INFO
+    ports:
+      - "8000:8000"
